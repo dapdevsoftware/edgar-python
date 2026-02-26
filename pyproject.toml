@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "edgar-client"
+version = "0.1.0"
+description = "Python client for the SEC EDGAR Financial Data API — institutional holdings, filings, and company data"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "DapDev", email = "info@dapdev.com" }]
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.24.0"]
+keywords = ["sec", "edgar", "finance", "holdings", "filings", "institutional", "13f"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://rapidapi.com/dapdev-dapdev-default/api/sec-edgar-financial-data-api"
+Repository = "https://github.com/dapdevsoftware/edgar-python"
+"API Dashboard" = "https://rapidapi.com/dapdev-dapdev-default/api/sec-edgar-financial-data-api"
+"Bug Tracker" = "https://github.com/dapdevsoftware/edgar-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["edgar_client"]
